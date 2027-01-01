@@ -30,3 +30,9 @@ body {
 section {
   scroll-margin-top: var(--header-height);
 }
+
+@media (max-width: 768px) {
+  :root {
+    --header-height: 72px;
+  }
+}

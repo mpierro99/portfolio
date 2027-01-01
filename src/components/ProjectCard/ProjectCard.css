@@ -83,3 +83,21 @@
   width: 16px;
   height: 16px;
 }
+
+@media (max-width: 768px) {
+  .project-card {
+    min-height: auto;
+  }
+
+  .project-card__image {
+    height: 160px;
+  }
+
+  .project-card__body {
+    padding: 20px;
+  }
+
+  .project-card__links {
+    gap: 16px;
+  }
+}

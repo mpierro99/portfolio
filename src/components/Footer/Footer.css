@@ -31,3 +31,19 @@
   color: var(--color-text-secondary);
   text-align: center;
 }
+
+@media (max-width: 1024px) {
+  .footer {
+    padding: 80px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 64px 20px;
+  }
+
+  .footer__title {
+    font-size: 32px;
+  }
+}
