@@ -1,7 +1,7 @@
 import type { Project } from "../types";
-import workspaceHubImg from "../assets/projects/workspacehub.svg";
-import meshAiImg from "../assets/projects/meshai.svg";
-import flashcardsImg from "../assets/projects/flashcards.svg";
+import workspaceHubImg from "../assets/projects/workspacehub.png";
+import meshAiImg from "../assets/projects/meshai.png";
+import flashcardsImg from "../assets/projects/flashcards.png";
 
 export const projects: Project[] = [
   {
