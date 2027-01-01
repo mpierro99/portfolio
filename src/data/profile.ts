@@ -8,6 +8,7 @@ export const profile: Profile = {
   email: "maxpierro99@gmail.com",
   githubUrl: "https://github.com/mpierro99",
   linkedinUrl: "#",
+  twitterUrl: "#",
   locationUrl: "https://www.google.com/maps/place/United+States",
   locationText: "Remote (US)",
   resume: "/resume.txt",

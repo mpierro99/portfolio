@@ -1,0 +1,76 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 36px;
+}
+
+.contact__list,
+.contact__social-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact__list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.contact__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.contact__link_email {
+  color: var(--color-text-primary);
+}
+
+.contact__link_location {
+  color: var(--color-text-secondary);
+}
+
+.contact__link_resume {
+  font-weight: 600;
+  color: var(--color-blue);
+}
+
+.contact__link_resume:hover {
+  text-decoration: underline;
+}
+
+.contact__icon {
+  width: 20px;
+  height: 20px;
+}
+
+.contact__social-list {
+  display: flex;
+  gap: 16px;
+}
+
+.contact__social-link {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e6e6e6;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+.contact__social-link:hover {
+  background-color: var(--color-hover-secondary);
+}
+
+.contact__social-icon {
+  width: 18px;
+  height: 18px;
+}
