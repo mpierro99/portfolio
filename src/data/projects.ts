@@ -1,7 +1,7 @@
 import type { Project } from "../types";
 import workspaceHubImg from "../assets/projects/workspacehub.svg";
 import meshAiImg from "../assets/projects/meshai.svg";
-import knowledgeHubImg from "../assets/projects/knowledge-hub.svg";
+import flashcardsImg from "../assets/projects/flashcards.svg";
 
 export const projects: Project[] = [
   {
@@ -27,14 +27,14 @@ export const projects: Project[] = [
     liveUrl: "https://mytodoapp.allisons.org",
   },
   {
-    id: "knowledge-hub",
-    name: "Knowledge Hub",
+    id: "flashcards",
+    name: "Flashcards",
     description: [
-      "A React and TypeScript frontend built with Vite, connected to a REST API.",
-      "Includes user registration and login with token-based authentication, and app-wide state managed with React Context.",
+      "A responsive study app built around decks of flashcards. Browse decks, open one to review its cards, and practice by flipping through them in a carousel.",
+      "Built with vanilla JavaScript ES modules and hash-based routing. Decks are saved to a database through a REST API using fetch, with input validation and error messages shown in a modal.",
     ],
-    image: knowledgeHubImg,
-    githubUrl: "#",
-    liveUrl: "#",
+    image: flashcardsImg,
+    githubUrl: "https://github.com/mpierro99/ai-se_project_flashcards",
+    liveUrl: "https://mpierro99.github.io/ai-se_project_flashcards",
   },
 ];

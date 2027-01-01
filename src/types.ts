@@ -5,7 +5,6 @@ export interface Profile {
   email: string;
   githubUrl: string;
   linkedinUrl: string;
-  twitterUrl: string;
   locationUrl: string;
   locationText: string;
   resume: string;

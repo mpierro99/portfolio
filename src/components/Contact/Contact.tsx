@@ -5,12 +5,10 @@ import mapPinIcon from "../../assets/icons/map-pin.svg";
 import fileTextIcon from "../../assets/icons/file-text.svg";
 import githubIcon from "../../assets/icons/github.svg";
 import linkedinIcon from "../../assets/icons/linkedin.svg";
-import twitterIcon from "../../assets/icons/twitter.svg";
 
 const socialLinks = [
   { label: "GitHub", href: profile.githubUrl, icon: githubIcon },
   { label: "LinkedIn", href: profile.linkedinUrl, icon: linkedinIcon },
-  { label: "Twitter", href: profile.twitterUrl, icon: twitterIcon },
 ];
 
 export function Contact() {
