@@ -5,8 +5,28 @@
   --color-bg-secondary: #c5e0fc;
   --color-blue: #3f96f3;
   --color-hover-secondary: #c5e0fc;
+
+  --header-height: 75px;
+  --radius: 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  color: var(--color-text-primary);
   background-color: var(--color-bg-primary);
+}
+
+section {
+  scroll-margin-top: var(--header-height);
 }
